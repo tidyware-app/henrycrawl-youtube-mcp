@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tidyware-app/henrycrawl-youtube-mcp",
+  "title": "HenryCrawl YouTube MCP",
+  "description": "YouTube comments (with replies) and video transcripts as JSON. No Google API key. $9/mo.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/tidyware-app/henrycrawl-youtube-mcp",
+  "repository": {
+    "url": "https://github.com/tidyware-app/henrycrawl-youtube-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://henrycrawl-ecommerce-mcp.henrycrawl.workers.dev/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Your HenryCrawl license key as 'Bearer <key>'. YouTube API plan $9/month (1,000 credits): https://buy.polar.sh/polar_cl_J7fPoc38ZGGEtI4yhNf1KrAKRhK5r1kXpnJhX40JNyZ",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
